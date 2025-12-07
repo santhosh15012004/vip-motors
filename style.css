@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+.nav{
+    background-color: black;
+    color: white;
+    padding: 15px;
+   position: fixed;
+   left: 0;
+   right: 0;
+/* transition:all 0.3s; */
+
+
+}
+
+.nav1{
+    transition:all 0.3s ease;
+    position: relative;
+}
+
+li,h1,ul{
+    display: inline;
+}
+ul{
+    margin-left: 70%;
+    color:white
+  
+}
+li{
+    cursor: pointer;
+   
+}
+li:hover{
+    color: rgb(241, 11, 11);
+    
+}
+input{
+margin: 10px;
+width: 50%;
+padding: 13px;
+
+}
+.search{
+    text-align: center;
+}
+.op{
+    opacity: 50%;
+}
+.box{
+border-color: black;
+padding: 20px;
+border-style: solid;
+border-width: 2px;
+display: inline-block;
+width: 260px;
+text-align: center;
+}
+.box{
+margin: 30px;
+
+}
+.service{
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+    
+}
+
+.whyus{
+text-align: center;
+}
+.us{
+border-color: black;
+padding: 20px;
+border-style: solid;
+border-width: 2px;
+display: inline-block;
+width: 260px;
+text-align: center;
+border-radius: 25px;
+background-color: rgb(255, 255, 255);
+
+
+    
+}
+.az{
+
+opacity: 50%;
+
+}
+
+.ss{
+opacity: 50%;
+
+}
+textarea{
+    width:500px;
+    height: 150px;
+   
+}
+.name{
+
+/* border-style: solid; */
+width: 550px;
+border-radius: 3%;
+background-color: rgb(211, 211, 255);
+padding: 20px;
+
+}
+.content{
+
+    background-color: rgb(203, 245, 255);
+}
+a{
+scroll-behavior: smooth;
+
+
+
+}
+.contact{
+
+
+
+display: grid;
+gap: 30px;
+
+
+}
+.contactwar{
+
+display:flex;
+margin: 30px;
+gap: 50px;
+
+}
+.info{
+background: rgb(211, 211, 255);
+border-radius: 6%;
+
+padding-left: 20px;
+
+}
+.footercontant{
+background-color: aqua;
+display: grid;
+grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+gap: 20px;
+padding: 20px;
+
+
+}
+.footer{
+color: white;
+background-color: black;
+
+}
+.animation{
+animation:fadeInup 1s ease;
+
+}
